@@ -4,17 +4,19 @@ A voice assistant that runs on your own Windows PC. Say "Ultron", ask for someth
 
 ## Install
 
-1. Open the [newest release](../../releases/latest) and download **Setup-Ultron.exe** (under 1 MB). You don't need the other files: Setup fetches them.
-2. Open it, choose where Ultron goes, and press **Install**. It shows what it downloads, how big it is and where it comes from.
-3. Ultron opens and offers the parts that suit your PC. Nothing else is downloaded until you choose it. The Brain is usually 5 to 40 GB.
+1. Open the [newest release](../../releases/latest) and download **Setup-Ultron.exe** (about 1.6 GB). You don't need the other files.
+2. Open it, choose where Ultron goes, and press **Install**. Everything Ultron needs to start is in that one file.
+3. Ultron opens and offers a Brain that suits your PC, usually 5 to 40 GB. Nothing is downloaded until you choose it.
 
-Windows may say "Windows protected your PC", because Setup isn't signed by a company. Click **More info**, then **Run anyway**. Only do that for a file you downloaded from this page.
+Windows may say "Windows protected your PC", because Setup isn't signed by a company. Click **More info**, then **Run anyway**. Only do that for a file you downloaded from this page. If your antivirus says it found something, don't open the file: report it under Issues instead.
 
 **Needs:** Windows 10 or 11 (64-bit) and about 5 GB free, plus room for a Brain. A graphics card with 8 GB or more makes it much quicker.
 
 ## Update
 
-In Ultron: **More > Settings > Check for updates**, then **Update now**. Only the parts that changed are downloaded. Your settings, chats and Brain stay. Ultron never checks by itself.
+In Ultron: **More > Settings > Check for updates**, then **Update now**. Most updates are a few MB. Your settings, chats and Brain stay. Ultron never checks by itself.
+
+You can also open a newer Setup-Ultron.exe and choose the same folder.
 
 ## Remove
 
@@ -25,7 +27,7 @@ Windows **Settings > Apps > Installed apps > Ultron > Uninstall**. You choose wh
 | File | What it is |
 |---|---|
 | `Setup-Ultron.exe` | The only one you need |
-| `ultron.json` | The version, and the size and SHA-256 of every part |
-| `ultron-*.pack` | Ultron's parts. Setup checks each one before using it |
+| `ultron.json` | The version and the SHA-256 checksums |
+| `ultron-*.pack` | What "Update now" fetches. Ultron checks each one before using it |
 
 Ultron is free software under the Apache License 2.0. It began from Open Ultron and OpenJarvis; everything it's built on is credited in Ultron under **Settings > Credits**.
