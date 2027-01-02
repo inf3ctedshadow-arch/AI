@@ -1,33 +1,31 @@
-# Ultron
+# Ultron for Windows
 
-A voice assistant that runs on your own Windows PC. Say "Ultron", ask for something, and it does it or answers out loud. What you say stays on your computer.
+Ultron is a voice assistant that runs on your PC. Ask a question, dictate text or get help with a desktop task. You can run speech and reasoning locally once the required models and engines are installed.
 
-## Install
+## Choose a download
 
-1. Open the [newest release](../../releases/latest) and download **Setup-Ultron.exe** (about 1.6 GB). You don't need the other files.
-2. Open it, choose where Ultron goes, and press **Install**. Everything Ultron needs to start is in that one file.
-3. Ultron opens and offers a Brain that suits your PC, usually 5 to 40 GB. Nothing is downloaded until you choose it.
+| Version | Who it’s for |
+| --- | --- |
+| [Latest stable release](https://github.com/inf3ctedshadow-arch/AI/releases/latest) | The current stable Windows installer |
+| [1.5.2 pre-release](https://github.com/inf3ctedshadow-arch/AI/releases/tag/v1.5.2) | Testers who want to try improved setup, typing recovery and voice corrections |
 
-Windows may say "Windows protected your PC", because Setup isn't signed by a company. Click **More info**, then **Run anyway**. Only do that for a file you downloaded from this page. If your antivirus says it found something, don't open the file: report it under Issues instead.
+Download **Setup-Ultron.exe** from the release you chose. The manifest and update packs are for Ultron’s updater. Use the full installer to test 1.5.2.
 
-**Needs:** Windows 10 or 11 (64-bit) and about 5 GB free, plus room for a Brain. A graphics card with 8 GB or more makes it much quicker.
+## Install and test
 
-## Update
+1. Use 64-bit Windows 10 or 11. Allow about 5 GB for installation plus space for your chosen model, typically 5–40 GB.
+2. The 1.5.2 installer is **unsigned**. Compare its SHA-256 with the checksum in the release notes. If Windows or your antivirus blocks the file, stop and investigate before proceeding.
+3. Close Ultron and back up any existing profile. For a first test, choose an empty folder and use disposable files.
+4. Choose compatible local models or review the proposed downloads in setup. For a disconnected PC, prepare the required engines and models in advance.
 
-In Ultron: **More > Settings > Check for updates**, then **Update now**. Most updates are a few MB. Your settings, chats and Brain stay. Ultron never checks by itself.
+## Privacy and desktop control
 
-You can also open a newer Setup-Ultron.exe and choose the same folder.
+**Local only** restricts Ultron’s network use. Optional online features, downloads and integrations can send requests outside your computer. Other applications, including a browser opened by a desktop task, have their own network access.
 
-## Remove
+Review actions before approving them. Keep a manual way to take control. Spoken interruptions can be misheard. Avoid testing with private documents or sensitive accounts.
 
-Windows **Settings > Apps > Installed apps > Ultron > Uninstall**. You choose what to remove and what to keep.
+## Updates and removal
 
-## The files in a release
+Check for updates in Ultron’s settings. Pre-releases are separate from the stable download. To remove Ultron, find it in **Windows Settings → Apps → Installed apps** and select **Uninstall**. Review the options for keeping your data.
 
-| File | What it is |
-|---|---|
-| `Setup-Ultron.exe` | The only one you need |
-| `ultron.json` | The version and the SHA-256 checksums |
-| `ultron-*.pack` | What "Update now" fetches. Ultron checks each one before using it |
-
-Ultron is free software under the Apache License 2.0. It began from Open Ultron and OpenJarvis; everything it's built on is credited in Ultron under **Settings > Credits**.
+Ultron is based on Open Ultron and OpenJarvis. See **Settings → Credits** and the included notices for attribution and licenses.
